@@ -12,8 +12,8 @@ elif b=="/":
     if c!=0:
         print(a/c)
     else:
-        print("cannot divide by zero")
+        print("Cannot Divide by Zero")
 elif b=="-":
     print(a-c)
 else:
-    print("Fail")
+    print("Retry")
