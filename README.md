@@ -29,4 +29,4 @@ The program:
 4. Performs the calculation based on the operator
 5. Displays the result or an error message
 
----
+-------------------------
